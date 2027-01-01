@@ -78,11 +78,17 @@ At **Accenture** *(July 2023 – Present)*, I build full-stack web applications 
 
 ---
 
-## 🏆 Certifications
+## 🏆 Cloud Certifications
 
-![Claude Certified Architect – Professional](https://img.shields.io/badge/Claude_Certified_Architect-Professional-D97757?style=flat-square&logo=claude&logoColor=white)
-![Claude Certified Developer – Professional](https://img.shields.io/badge/Claude_Certified_Developer-Professional-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![AWS Certified Machine Learning Engineer – Associate](https://img.shields.io/badge/AWS_Certified_MLE-Associate-232F3E?style=flat-square)
-![Google Cloud Associate Cloud Engineer](https://img.shields.io/badge/Google_Cloud-Associate_Cloud_Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+| Certification | Issuer | Issued | Credential |
+| --- | --- | --- | --- |
+| ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) **AWS Certified Machine Learning Engineer – Associate** | Amazon Web Services | Jun 2026 | [Verify ↗](https://cp.certmetrics.com/amazon/en/public/verify/credential/4572e66ad8c049e4818d54cc57c34d3b) |
+| ![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) **Associate Cloud Engineer** | Google Cloud | Jan 2026 | [Verify ↗](https://www.credly.com/badges/6c4b4941-14c7-452b-b150-4b951ed73813/public_url) |
+| ![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) **Certified Partner Specialist – Gemini Agent Development** | Google Cloud | Sep 2026 | [Verify ↗](https://www.credly.com/badges/7a9c7f31-8517-47cf-bb22-4debc794b49c/public_url) |
+| ![Claude](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=claude&logoColor=white) **Claude Certified Architect – Professional** | Anthropic | Nov 2026 | [Verify ↗](https://www.credly.com/badges/3857efc1-ed14-45ef-89f3-583e87aaa9dc) |
+| ![Claude](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude Certified Developer – Professional** | Anthropic | Dec 2026 | [Verify ↗](https://www.credly.com/badges/e9c40df9-2c6d-4a3c-8da1-8fadd7c6544f/public_url) |
+| ![Claude](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=claude&logoColor=white) **Claude Certified Architect – Foundations** | Anthropic | Nov 2026 | [Verify ↗](https://www.credly.com/badges/039563eb-94a7-41cd-b083-dd58b1326419) |
+| ![Claude](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude Certified Developer – Foundations** | Anthropic | Oct 2026 | [Verify ↗](https://www.credly.com/badges/13eb11c2-9396-4a4b-9da1-a8bcbc6c22b7) |
+| ![Claude](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=claude&logoColor=white) **Claude Certified Associate – Foundations** | Anthropic | Nov 2026 | [Verify ↗](https://www.credly.com/badges/23e67df4-8892-4a2c-a765-4f5a7fb64b34) |
 
-🔗 [Verify all certifications on my portfolio](https://www.rashmiranjanparija.in/)
+🔗 [See all 15 certifications (including Development & earlier courses) on my portfolio](https://www.rashmiranjanparija.in/#certifications)
