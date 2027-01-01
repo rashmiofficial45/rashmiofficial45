@@ -2,7 +2,7 @@
 
 **Full-Stack Developer · 3.5+ years of experience** building production web applications, real-time dashboards, and citation-grounded AI systems with **React, TypeScript, Next.js, and Node.js**.
 
-At **Accenture** *(July 2023 – Present)*, I build a healthcare platform used by patients, clinicians, and administrators — spanning SSO/RBAC, live WebSocket dashboards, Redis caching, MongoDB indexing, and CI/CD release gates. Outside work, I design, ship, benchmark, and maintain end-to-end products.
+At **Accenture** *(July 2023 – Present)*, I build full-stack web applications and APIs — focusing on React/TypeScript interfaces, backend services, performance, testing, and CI/CD delivery. Outside work, I design, ship, benchmark, and maintain end-to-end products.
 
 📍 Bhubaneswar, India · 💼 Open to Full-Stack / Frontend / Backend Developer roles
 
@@ -22,11 +22,11 @@ At **Accenture** *(July 2023 – Present)*, I build a healthcare platform used b
 
 ## 🛠️ What I've Built & Shipped
 
-### 🏥 Healthcare Platform — Accenture *(Jul 2023 – Present · 3.5+ yrs)*
-- 🔐 **Auth & Access:** Integrated SSO and role-based access control across patient, clinician, and admin workflows.
-- ⚡ **Real-Time Dashboards:** Combined REST + WebSocket updates across 3 live dashboards with React Query caching and optimistic updates.
-- 🗄️ **Backend & Performance:** Cached repeated API responses in Redis and indexed high-frequency MongoDB queries to cut redundant DB load.
-- ✅ **Quality & Delivery:** Built reusable TypeScript + Tailwind CSS UI controls, Jest/Vitest test suites, and CI/CD gates that block failing releases.
+### 💼 Software Engineering — Accenture *(Jul 2023 – Present · 3.5+ yrs)*
+- 🔐 **Auth & Access:** Implement authentication and role-based access control across web applications.
+- ⚡ **Real-Time UI:** Build responsive React & TypeScript interfaces backed by REST APIs, WebSockets, and client-side caching.
+- 🗄️ **Backend & Performance:** Develop backend APIs with Redis caching and database indexing to keep frequent queries fast.
+- ✅ **Testing & Delivery:** Maintain reusable UI components, unit and integration tests with Jest & Vitest, and CI/CD release checks.
 
 ---
 
